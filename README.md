@@ -1,6 +1,6 @@
 # Оно тебе надо
 
-https://github.com/alyaivaostavtevpokoe-crypto/ono-tebe-nado.git
+https://github.com/alyaivaostavtevpokoe-crypto/ono-tebe-nado
 
 Лендинг аукциона «Оно тебе надо» — вещей, в которые никто не верил, но которые стали культовыми.
 
